@@ -1,0 +1,6 @@
+{
+  "name": "Asma Jewelery",
+  "description": "Timeless fine jewellery boutique offering bridal, traditional, modern, and everyday luxury collections with direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
